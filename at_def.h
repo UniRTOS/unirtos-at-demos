@@ -1,5 +1,5 @@
 /*****************************************************************/ /**
-* @file at_demo_def.h
+* @file at_def.h
 * @brief
 * @author larson.li@quectel.com
 * @date 2025-05-14
@@ -19,7 +19,7 @@
 #include "qosa_def.h"
 #include "qosa_sys.h"
 #include "qosa_at_param.h"
-#include "at_demo_cmd.h"
+#include "at_cmd.h"
 
 /*===========================================================================
  *  Macro Definition

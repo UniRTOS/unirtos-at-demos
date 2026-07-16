@@ -18,7 +18,7 @@
 #include "qosa_log.h"
 #include "qosa_at_cmd.h"
 #include "at_demo.h"
-#include "at_demo_def.h"
+#include "at_def.h"
 #include "unirtos_app_init_registry.h"
 
 #include <stdlib.h>

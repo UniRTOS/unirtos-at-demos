@@ -1,5 +1,5 @@
 /*****************************************************************/ /**
-* @file at_demo_cmd.h
+* @file at_cmd.h
 * @brief
 * @author larson.li@quectel.com
 * @date 2025-05-14
